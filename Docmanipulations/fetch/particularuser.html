@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: black;
+            color: white;
+            font-family: 'Times New Roman', Times, serif;
+
+        }
+        #main{
+            display: flex;
+            justify-content:center;
+
+        }
+    </style>
+</head>
+<body>
+
+    <div id="main"></div>
+    <form onsubmit="handleSubmit()">
+        <input type="number" id="userinput">
+        <button type="submit">search</button>
+    </form>
+    <div>
+        <div id="output"></div>
+    </div>
+    <script>
+  const handleSubmit=async()=>{
+    e.preventDefault()
+    const userinput=document.getElementById("userinput").value;
+  }
+  handleSubmit()
+    </script>
+</body>
+</html>

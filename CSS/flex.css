@@ -1,0 +1,41 @@
+*{
+    font-family: 'Times New Roman', Times, serif;
+    background: lightgreen;
+    color:orange;
+}
+h1{
+    font-size: 20px;
+    margin: 50px;
+    text-align: center;
+    justify-content: center;
+    margin-top:20px;
+}
+#main{
+    border: 30px solid lightblue;
+    background: blanchedalmond;New Roman', Times, serif;
+    padding: 0;
+    margin: 20px;
+    box-sizing: border;
+    border-radius:30px ;
+    display: flex;
+    flex-wrap:wrap;
+}
+.boxes{
+    height:100px;
+    width: 100px;
+    margin:20px;
+}
+@media(max-width:1200px){
+    *{
+        background-color: darkblue;
+    }
+    @media(max-width:960px){
+    *{
+        background-color:yellow;
+    }
+    @media(max-width:760px){
+    *{
+        background-color:purple;
+    }
+}
+)

@@ -1,0 +1,207 @@
+<!Doctype html>
+<html lang="en">
+
+<head>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+  <title>Hello, world!</title>
+  <style>
+    section {
+      height: 100vh;
+    }
+
+    body {
+      color: aliceblue;
+      background-attachment: fixed;
+      background-size: cover;
+      background-image: url('./background.jpg');
+    }
+
+    #About {
+      margin-top: 200px;
+    }
+
+    #Skills {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 20%;
+    }
+
+    .skill {
+      align-items: center;
+      justify-content: center;
+      display: flex;
+      height: 100px;
+      width: 100px;
+      background: lightskyblue;
+      border-radius: 50%;2s
+      transition-duration: ;
+
+
+    }
+  </style>
+</head>
+
+<body class="bg-secondary">
+  <nav class="navbar navbar-expand-lg navbar-light bg-primary">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">website</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo02"
+        aria-controls="navbarTogglerDemo02" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarTogglerDemo02">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#home">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#About">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#contacts">Contacts </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#skills">Skills</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#projects">Projects</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link disabled" href="#" tabindex="-1" aria-disabled="true">Disabled</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header>
+    <h1 class="text-center text-info mt-4"><i>portfolio</i></h1>
+  </header>
+  <main>
+    <section id="Home">
+      Home
+      <div class="container">
+        <div class="row">
+          <div class="col-sm-12 col-md-6">
+            <h1>Software developer</h1>
+            Lorem ipsum dolor sit amet consectetur, adipisicinelit.
+            Quae, corporis, ipsum deleniti ex perspiciatis consequuntur doloribus optio
+            neque eum, impedit
+            unde voluptatem voluptates aut autem ad molestias dolorem beatae
+          </div>
+
+          <div class="col-md-6 col-sm-12">
+            <img src="profile1.image.jpg" alt="profile-image" class="img-fluid img-thumbnail">
+
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="About">
+      About
+      <div class="container">
+        <div class="row">
+          <div class="col-md-6 col-sm-12">
+            <h1>Programming</h1>
+            <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Nihil temporibus explicabo quaerat consequuntur
+              est amet illum aperiam asperiores, placeat ducimus non, earum labore ratione facere quibusdam porro,
+              sapiente assumenda molestias?</p>
+          </div>
+          <div class="col-md-6 col-sm-12">
+
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="Contacts">
+      <form>
+        <div class="mb-3">
+          <label for="exampleInputEmail1" class="form-label">Email address</label>
+          <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+          <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+        </div>
+        <div class="mb-3">
+          <label for="exampleInputText1" class="form-label">Text</label>
+          <input type="Text" class="form-control" id="exampleInputText1">
+        </div>
+        <div class="mb-3 form-check">
+          <input type="checkbox" class="form-check-input" id="exampleCheck1">
+          <label class="form-check-label" for="exampleCheck1">Check me out</label>
+        </div>
+        <button type="submit" class="btn btn-primary">Submit</button>
+      </form>
+    </section>
+    <section id="Skills">
+      <div class="skill">html</div>
+      <div class="skill">css</div>
+      <div class="skill">pytho</div>
+      <div class="skill">Mangodb</div>
+      <div class="skill">sql</div>
+      <div class="skill">bootstrap</div>
+      <div class="skill">django</div>
+      <div class="skill">javascript</div>
+      <div class="skill">Flask</div>
+      <div class="skill">java</div>
+    </section>
+    <section id="Projects">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-3 col-sm-6">
+            <div class="card" style="width: 18rem;">
+              <img src="..." class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-title">Card title</h5>
+                <p class="card-text">Some quick example text to build on the card title and make up the bulk of the
+                  card's content.</p>
+                <a href="#" class="btn btn-primary">Go somewhere</a>
+              </div>
+            </div>
+
+          </div>
+          <div class="col-md-3 col-sm-6">
+            <div class="card" style="width: 18rem;">
+              <img src="..." class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-title">Card title</h5>
+                <p class="card-text">Some quick example text to build on the card title and make up the bulk of the
+                  card's content.</p>
+                <a href="#" class="btn btn-primary">Go somewhere</a>
+              </div>
+            </div>
+
+          </div>
+          <div class="col-md-3 col-sm-6">
+            <div class="card" style="width:18rem;">
+              <img src="..." class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-title">Card title</h5>
+                <p class="card-text">Some quick example text to build on the card title and make up the bulk of the
+                  card's content.</p>
+                <a href="#" class="btn btn-primary">Go somewhere</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>`
+    </section>
+    <section></section>
+  </main>
+  <footer class="big-secondary p-3 text-center fixed-bottom">
+    <h3>&copy;all rights reserved</h3>
+    </h3>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+    crossorigin="anonymous"></script>
+
+
+</body>
+
+</html>

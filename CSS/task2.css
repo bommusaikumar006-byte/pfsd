@@ -1,0 +1,36 @@
+*{
+    background-color:white;
+}
+#main{
+    border:5px solid rgb(18, 15, 15);
+display:flex;
+align-items:center;
+justify-content:center;
+flex-wrap: wrap;
+}
+.box{
+    border: 5px solid lightblue;
+    height: 300px;
+    width: 300px;
+    margin: 20px;
+    padding: 20px;
+    font-color: lightblue;
+    overflow: auto;
+    gap: 20px;
+    transition:background-color 5s;
+    button{
+        background-color: blue;
+    }
+}
+#main.box img{
+    display: block;
+    height:10%
+    object-fit:cover;
+}
+#main .box h1{
+    text-align:center;
+    font-size: large;
+    font-weight:bold;
+    font-family: sans-serif;
+    text-decoration:underline;
+}
